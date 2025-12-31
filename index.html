@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شقق للكراء في مدينة الحسيمة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+        }
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.5);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #007BFF;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .feature {
+            background: #f0f0f0;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+            width: 200px;
+        }
+        .cta-button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+        .form {
+            margin-top: 20px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .testimonial {
+            font-style: italic;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <div class="container">
+            <h1>شقق للكراء في مدينة الحسيمة</h1>
+            <p>اكتشف أفضل شقق للكراء في قلب مدينة الحسيمة. موقع ممتاز، أسعار تنافسية، وخدمات ما بعد الكراء.</p>
+            <div class="features">
+                <div class="feature">موقع ممتاز</div>
+                <div class="feature">أسعار تنافسية</div>
+                <div class="feature">خدمات ما بعد الكراء</div>
+            </div>
+            <button class="cta-button">احجز الآن</button>
+            <button class="cta-button">اعرف المزيد</button>
+            <div class="form">
+                <h3>اترك بياناتك وسنتواصل معك</h3>
+                <input type="text" placeholder="الاسم" required>
+                <input type="tel" placeholder="رقم الهاتف" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <textarea placeholder="نوع الشقة المطلوبة"></textarea>
+                <button class="cta-button">إرسال</button>
+            </div>
+            <div class="testimonial">
+                "كانت تجربة رائعة، شقة ممتازة وخدمة مهنية." - عميل سابق
+            </div>
+        </div>
+    </div>
+</body>
+</html>
